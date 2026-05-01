@@ -1,37 +1,24 @@
 {
-  "name": "online-markdown",
+  "name": "md2wechat",
   "version": "1.0.0",
-  "description": "A online markdown converter specially for Wechat Public formatting.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "Convert Markdown to WeChat-compatible HTML using Claude Code CLI",
+  "main": "lib/converter.js",
+  "bin": {
+    "md2wechat": "./bin/md2wechat.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/barretlee/online-markdown.git"
+  "scripts": {
+    "start": "node bin/md2wechat.js",
+    "test": "echo \"No tests yet\" && exit 0"
   },
   "keywords": [
-    "wechat",
     "markdown",
-    "format"
+    "wechat",
+    "converter",
+    "claude"
   ],
-  "author": "Barret Lee <barret.china@gmail.com>",
+  "author": "gxlself",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/barretlee/online-markdown/issues"
-  },
-  "homepage": "https://github.com/barretlee/online-markdown",
   "dependencies": {
-    "copy-webpack-plugin": "~4.0.1"
-  },
-  "devDependencies": {
-    "css-loader": "^0.26.1",
-    "file-loader": "^0.10.0",
-    "jsx-loader": "^0.13.2",
-    "less": "^2.7.2",
-    "less-loader": "^2.2.3",
-    "style-loader": "^0.13.1",
-    "url-loader": "^0.5.7",
-    "webpack": "^2.2.1"
+    "commander": "^12.0.0"
   }
 }
